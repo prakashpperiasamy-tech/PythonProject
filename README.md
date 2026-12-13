@@ -8,8 +8,8 @@ A collection of Python and Jupyter Notebook exercises covering core Python conce
 | --- | --- |
 | [`04-Learning_Variables.ipynb`](04-Learning_Variables.ipynb) | Variables and type hints, numeric operations, strings, booleans, `None`, type conversion, f-strings, lists, dictionaries, nested data structures, sets, membership and comparison operators, and conditional statements |
 | [`01-Learning_Loops.ipynb`](01-Learning_Loops.ipynb) | `for` and `while` loops, iterables, `enumerate`, `range`, batching, accumulation, `break`, `continue`, and list/dictionary comprehensions |
-| [`02-Function & Data structures.ipynb`](02-Function%20%26%20Data%20structures.ipynb) | Functions, default parameters, `*args`, `**kwargs`, combining arguments and keyword arguments, and list operations |
-| [`08-Pydantic.ipynb`](08-Pydantic.ipynb) | Pydantic `BaseModel`, typed fields, data validation, automatic type conversion, and model serialization with `model_dump()` |
+| [`02-Function & Data structures.ipynb`](02-Function%20%26%20Data%20structures.ipynb) | Functions, default parameters, `*args`, `**kwargs`, combined arguments and keyword arguments, list and dictionary methods, sets, tuple unpacking, `zip()`, and `min()`/`max()` |
+| [`08-Pydantic.ipynb`](08-Pydantic.ipynb) | Pydantic `BaseModel`, typed fields, data validation and `ValidationError`, automatic type conversion, and model serialization with `model_dump()` |
 
 ## Getting started
 
@@ -22,7 +22,8 @@ python -m venv .venv
 Activate it:
 
 - macOS/Linux: `source .venv/bin/activate`
-- Windows: `.venv\Scripts\activate`
+- Windows (Command Prompt): `.venv\Scripts\activate`
+- Windows (PowerShell): `.venv\Scripts\Activate.ps1`
 
 ### 2. Install Jupyter
 
